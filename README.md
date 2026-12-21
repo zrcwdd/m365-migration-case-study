@@ -42,4 +42,16 @@ finance, and a setup that would keep working when someone left.
 
 ## Screenshots
 
-_To be added, with client details removed._
+Client details are covered with black boxes.
+
+![Domain records page in the Microsoft 365 admin center, with the MX, TXT and CNAME records all marked OK](screenshots/dns-records.png)
+
+_The DNS records that route mail, approve senders (SPF) and connect Outlook, all showing OK._
+
+![Shared mailboxes page in the Microsoft 365 admin center, listing three mailboxes](screenshots/shared-mailboxes.png)
+
+_Three shared mailboxes for team addresses, so nobody has to share a password._
+
+![Migration endpoints panel in the Exchange admin center, with one IMAP endpoint](screenshots/imap-endpoint.png)
+
+_The IMAP connection used to bring the old mail across._
